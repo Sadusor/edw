@@ -66,23 +66,22 @@
 | Driver | No, but I was only here for five minutes! | Όχι, αλλά ήμουν εδώ μόνο για πέντε λεπτά! |
 | **Officer** | I understand, but this space is reserved for people with disabilities. | Καταλαβαίνω, αλλά αυτή η θέση προορίζεται για άτομα με αναπηρία. |
 | Driver | There are no other parking spaces! Why are you picking on me? | Δεν υπάρχουν άλλες θέσεις στάθμευσης! Γιατί ασχολείστε ειδικά με εμένα; |
-| **Officer** | I understand your frustration, sir, but the rules are the same for everyone. | Κατανοώ τον εκνευρισμό σας, αλλά οι κανόνες ισχύουν για όλους. |
+| **Officer** | I understand your frustration, but the rules are the same for everyone. | Κατανοώ τον εκνευρισμό σας, αλλά οι κανόνες ισχύουν για όλους. |
 | Driver | This is ridiculous! I'm leaving now. You don't need to give me a ticket. | Αυτό είναι γελοίο! Φεύγω τώρα. Δεν χρειάζεται να μου κόψετε κλήση. |
-| **Officer** | Please remain calm. Moving your vehicle now does not change the fact that you were parked here without a permit. | Παρακαλώ, παραμείνετε ψύχραιμος. Το ότι μετακινείτε τώρα το όχημά σας δεν αλλάζει το γεγονός ότι σταθμεύσατε εδώ χωρίς άδεια. |
+| **Officer** | Please try to remain calm. I am afraid I cannot make an exception. | Παρακαλώ προσπαθήστε να παραμείνετε ψύχραιμος. Δυστυχώς, δεν μπορώ να κάνω εξαίρεση. |
 | Driver | I don't agree with you. What if I refuse to accept the ticket? | Διαφωνώ μαζί σας. Τι γίνεται αν αρνηθώ να δεχτώ την κλήση; |
 | **Officer** | You have the right to disagree. I can explain how to challenge the ticket through the official procedure. | Έχετε δικαίωμα να διαφωνείτε. Μπορώ να σας εξηγήσω πώς να υποβάλετε αντιρρήσεις μέσω της προβλεπόμενης διαδικασίας. |
 | Driver | All right. What should I do now? | Εντάξει. Τι πρέπει να κάνω τώρα; |
 | **Officer** | Please move your vehicle to a permitted parking space. | Παρακαλώ μετακινήστε το όχημά σας σε επιτρεπόμενη θέση στάθμευσης. |
 | Driver | Fine. I'll move it immediately. | Εντάξει. Θα το μετακινήσω αμέσως. |
-| **Officer** | Thank you for your cooperation. Have a nice day. | Ευχαριστώ για τη συνεργασία σας. Καλή σας ημέρα. |
+| **Officer** | I appreciate your cooperation. Have a nice day. | Εκτιμώ τη συνεργασία σας. Καλή σας ημέρα. |
 
 ### Useful phrases
 | English | Ελληνικά |
 |---|---|
 | I understand your frustration. | Καταλαβαίνω τον εκνευρισμό σας. |
-| Please keep your voice down. | Παρακαλώ, χαμηλώστε τον τόνο της φωνής σας. |
-| Let me explain the situation. | Επιτρέψτε μου να σας εξηγήσω την κατάσταση. |
-| The rules apply to everyone. | Οι κανόνες ισχύουν για όλους. |
-| You have the right to challenge the ticket. | Έχετε δικαίωμα να υποβάλετε αντιρρήσεις κατά της κλήσης. |
+| Please try to remain calm. | Παρακαλώ προσπαθήστε να παραμείνετε ψύχραιμος. |
+| I am afraid I cannot make an exception. | Δυστυχώς, δεν μπορώ να κάνω εξαίρεση. |
+| I appreciate your cooperation. | Εκτιμώ τη συνεργασία σας. |
 
 **Προσοχή:** Διατηρούμε την ψυχραιμία μας, δεν απαντάμε σε προκλήσεις, ακούμε τον πολίτη και εξηγούμε τη διαδικασία με σεβασμό. Πρόκειται για άσκηση αγγλικών και διαχείρισης αντιπαράθεσης, όχι για επίσημη νομική οδηγία.
